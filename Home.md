@@ -1062,4 +1062,10 @@ En general, los 3 modelos fueron eficientes y adecuados en la resolución del pr
 
 ![image](https://github.com/L1nkM3tal555/Proyecto1_Inteligencia_de_Negocios/assets/88841538/58c29954-b595-4d15-ad3a-3d0311fcd098)
 
+# Trabajo en equipo
+- Líder de proyecto: Santiago Bastos
+- Líder de negocio: Santiago Bastos
+- Líder de datos: Jesús Davila
+- Líder de analítica: David Valderrama
+
 
