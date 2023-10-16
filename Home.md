@@ -1,5 +1,4 @@
-<html xmlns:v="urn:schemas-microsoft-com:vml"
-xmlns:o="urn:schemas-microsoft-com:office:office"
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
 xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
 xmlns="http://www.w3.org/TR/REC-html40">
@@ -11,16 +10,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 <meta name=Originator content="Microsoft Word 15">
 <link rel=File-List
 href="file:///C:/Users/SANTIA~1/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-<link rel=Edit-Time-Data
-href="file:///C:/Users/SANTIA~1/AppData/Local/Temp/msohtmlclip1/01/clip_editdata.mso">
-<!--[if !mso]>
-<style>
-v\:* {behavior:url(#default#VML);}
-o\:* {behavior:url(#default#VML);}
-w\:* {behavior:url(#default#VML);}
-.shape {behavior:url(#default#VML);}
-</style>
-<![endif]--><!--[if gte mso 9]><xml>
+<!--[if gte mso 9]><xml>
  <o:OfficeDocumentSettings>
   <o:AllowPNG/>
  </o:OfficeDocumentSettings>
@@ -33,7 +23,7 @@ href="file:///C:/Users/SANTIA~1/AppData/Local/Temp/msohtmlclip1/01/clip_colorsch
  <w:WordDocument>
   <w:View>Normal</w:View>
   <w:Zoom>0</w:Zoom>
-  <w:TrackMoves>false</w:TrackMoves>
+  <w:TrackMoves/>
   <w:TrackFormatting/>
   <w:HyphenationZone>21</w:HyphenationZone>
   <w:PunctuationKerning/>
@@ -903,140 +893,6 @@ div.WordSection1
 	mso-level-number-position:left;
 	text-indent:-18.0pt;
 	font-family:Wingdings;}
-@list l1
-	{mso-list-id:399987782;
-	mso-list-type:hybrid;
-	mso-list-template-ids:-20293458 604635137 604635139 604635141 604635137 604635139 604635141 604635137 604635139 604635141;}
-@list l1:level1
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	font-family:Symbol;}
-@list l1:level2
-	{mso-level-number-format:bullet;
-	mso-level-text:o;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	font-family:"Courier New";}
-@list l1:level3
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	font-family:Wingdings;}
-@list l1:level4
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	font-family:Symbol;}
-@list l1:level5
-	{mso-level-number-format:bullet;
-	mso-level-text:o;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	font-family:"Courier New";}
-@list l1:level6
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	font-family:Wingdings;}
-@list l1:level7
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	font-family:Symbol;}
-@list l1:level8
-	{mso-level-number-format:bullet;
-	mso-level-text:o;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	font-family:"Courier New";}
-@list l1:level9
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	font-family:Wingdings;}
-@list l2
-	{mso-list-id:791169925;
-	mso-list-type:hybrid;
-	mso-list-template-ids:-416384106 604635145 604635139 604635141 604635137 604635139 604635141 604635137 604635139 604635141;}
-@list l2:level1
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	font-family:Wingdings;}
-@list l2:level2
-	{mso-level-number-format:bullet;
-	mso-level-text:o;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	font-family:"Courier New";}
-@list l2:level3
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	font-family:Wingdings;}
-@list l2:level4
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	font-family:Symbol;}
-@list l2:level5
-	{mso-level-number-format:bullet;
-	mso-level-text:o;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	font-family:"Courier New";}
-@list l2:level6
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	font-family:Wingdings;}
-@list l2:level7
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	font-family:Symbol;}
-@list l2:level8
-	{mso-level-number-format:bullet;
-	mso-level-text:o;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	font-family:"Courier New";}
-@list l2:level9
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	font-family:Wingdings;}
 ol
 	{margin-bottom:0cm;}
 ul
@@ -1098,12 +954,7 @@ table.MsoTableGrid
 	mso-ansi-language:ES;
 	mso-fareast-language:EN-US;}
 </style>
-<![endif]--><!--[if gte mso 9]><xml>
- <o:shapedefaults v:ext="edit" spidmax="1034"/>
-</xml><![endif]--><!--[if gte mso 9]><xml>
- <o:shapelayout v:ext="edit">
-  <o:idmap v:ext="edit" data="1"/>
- </o:shapelayout></xml><![endif]-->
+<![endif]-->
 </head>
 
 <body lang=ES-CO link="#0563C1" vlink="#954F72" style='tab-interval:35.4pt;
@@ -1147,112 +998,27 @@ Organización y rol dentro de ella que se   beneficia con la oportunidad definid
 Contacto con experto externo al proyecto | Correo: g.quintana1@uniandes.edu.co   Canal: Zoom.   Fecha de reunión: Aún sin definir.
 
 
- </span><![endif]><!--[if gte vml 1]></o:wrapblock><![endif]--><br
-style='mso-ignore:vglayout' clear=ALL>
-<u><span lang=EN-US style='mso-ansi-language:EN-US'>TF-IDF con Random Forest<span
-style='mso-no-proof:yes'> </span><o:p></o:p></span></u></p>
-
-<p class=MsoNormal style='margin-left:18.0pt'><span lang=EN-US
-style='mso-ansi-language:EN-US'><o:p>&nbsp;</o:p></span></p>
-
-<p class=MsoListParagraph style='text-align:justify;text-indent:-18.0pt;
-mso-list:l1 level1 lfo2'><![if !supportLists]><span style='font-family:Symbol;
-mso-fareast-font-family:Symbol;mso-bidi-font-family:Symbol;mso-ansi-language:
-ES-CO'><span style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span></span><![endif]><!--[if gte vml 1]><o:wrapblock><v:shape id="Imagen_x0020_1614025772"
-  o:spid="_x0000_s1026" type="#_x0000_t75" style='position:absolute;left:0;
-  text-align:left;margin-left:0;margin-top:96.3pt;width:298.25pt;height:133.8pt;
-  z-index:251658247;visibility:visible;mso-wrap-style:square;
-  mso-width-percent:0;mso-height-percent:0;mso-wrap-distance-left:9pt;
-  mso-wrap-distance-top:0;mso-wrap-distance-right:9pt;
-  mso-wrap-distance-bottom:0;mso-position-horizontal:center;
-  mso-position-horizontal-relative:margin;mso-position-vertical:absolute;
-  mso-position-vertical-relative:text;mso-width-percent:0;mso-height-percent:0;
-  mso-width-relative:page;mso-height-relative:page'>
-  <v:imagedata src="file:///C:/Users/SANTIA~1/AppData/Local/Temp/msohtmlclip1/01/clip_image015.png"
-   o:title=""/>
-  <w:wrap type="topAndBottom" anchorx="margin"/>
- </v:shape><![endif]--><![if !vml]><img width=398 height=178
- src="file:///C:/Users/SANTIA~1/AppData/Local/Temp/msohtmlclip1/01/clip_image016.png"
- v:shapes="Imagen_x0020_1614025772"><![endif]><!--[if gte vml 1]></o:wrapblock><![endif]--><br
-style='mso-ignore:vglayout' clear=ALL>
-<span lang=ES>Teniendo en cuenta las matrices de confusión anteriores, se puede
-afirmar que aparentemente es un excelente modelo, pues el 100% de los mensajes
-fueron categorizados correctamente en cada caso. Además, como se observará a
-continuación, el modelo tiene una muy buena precisión (del 100%). En términos de
-recall y f1-score, se tienen métricas favorables, pues no hay un overfitting, y
-la diferencia entre las métricas obtenidas en los datos de prueba y las
-obtenidas en los datos de entrenamiento es nula.</span><span style='mso-ansi-language:
-ES-CO'><o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=ES><o:p>&nbsp;</o:p></span></p>
-
-<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
-style='mso-ansi-language:ES-CO'>Mapa de actores<o:p></o:p></span></b></p>
-
-<p class=MsoNormal><span style='mso-ansi-language:ES-CO'><o:p>&nbsp;</o:p></span></p>
-
-<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
-style='mso-ansi-language:ES-CO'>Trabajo en equipo<o:p></o:p></span></b></p>
-
-<p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt;mso-list:l2 level1 lfo3'><![if !supportLists]><span
-style='font-family:Wingdings;mso-fareast-font-family:Wingdings;mso-bidi-font-family:
-Wingdings;mso-ansi-language:ES-CO;mso-bidi-font-weight:bold'><span
-style='mso-list:Ignore'>v<span style='font:7.0pt "Times New Roman"'>&nbsp; </span></span></span><![endif]><u><span
-style='mso-ansi-language:ES-CO;mso-bidi-font-weight:bold'>Líder de proyecto</span></u><span
-style='mso-ansi-language:ES-CO;mso-bidi-font-weight:bold'>: Santiago Bastos.<o:p></o:p></span></p>
-
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt;mso-list:l2 level1 lfo3'><![if !supportLists]><span
-style='font-family:Wingdings;mso-fareast-font-family:Wingdings;mso-bidi-font-family:
-Wingdings;mso-ansi-language:ES-CO;mso-bidi-font-weight:bold'><span
-style='mso-list:Ignore'>v<span style='font:7.0pt "Times New Roman"'>&nbsp; </span></span></span><![endif]><u><span
-style='mso-ansi-language:ES-CO;mso-bidi-font-weight:bold'>Líder de negocio:</span></u><span
-style='mso-ansi-language:ES-CO;mso-bidi-font-weight:bold'> Santiago Bastos.<o:p></o:p></span></p>
-
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt;mso-list:l2 level1 lfo3'><![if !supportLists]><span
-style='font-family:Wingdings;mso-fareast-font-family:Wingdings;mso-bidi-font-family:
-Wingdings;mso-ansi-language:ES-CO;mso-bidi-font-weight:bold'><span
-style='mso-list:Ignore'>v<span style='font:7.0pt "Times New Roman"'>&nbsp; </span></span></span><![endif]><u><span
-style='mso-ansi-language:ES-CO;mso-bidi-font-weight:bold'>Líder de datos</span></u><span
-style='mso-ansi-language:ES-CO;mso-bidi-font-weight:bold'>: Jesús Davila.<o:p></o:p></span></p>
-
-<p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt;mso-list:l2 level1 lfo3'><![if !supportLists]><span
-style='font-family:Wingdings;mso-fareast-font-family:Wingdings;mso-bidi-font-family:
-Wingdings;mso-ansi-language:ES-CO;mso-bidi-font-weight:bold'><span
-style='mso-list:Ignore'>v<span style='font:7.0pt "Times New Roman"'>&nbsp; </span></span></span><![endif]><u><span
-style='mso-ansi-language:ES-CO;mso-bidi-font-weight:bold'>Líder de analítica</span></u><span
-style='mso-ansi-language:ES-CO;mso-bidi-font-weight:bold'>: David Valderrama.<o:p></o:p></span></p>
 
 <!--EndFragment-->
 </body>
 
 </html>
 
-Informe Etapa 1
-Grupo 23:
-	Rafael Santiago Bastos Russi – 202110792
-	Jesús Alejandro Davila Pinchao – 202014263
-	David Santiago Valderrama Herrera - 201910987
 
-Entendimiento del negocio y enfoque analítico
-Oportunidad/Problema de Negocio	Dentro de los objetivos planteados se encuentra el desarrollo de un modelo analítico que permita discriminar comentarios teniendo en cuenta a cuál objetivo de desarrollo sostenible (ODS) pertenece. Los ODS son objetivos planteados por la Asamblea General de las Naciones Unidas, que fueron diseñados con el fin de abordar muchos de los desafíos globales actuales. Para este proyecto se trabajará sobre los objetivos 3, 4 y 5. El objetivo 3 es sobre la salud y bienestar. En Colombia es un tema complejo que se ha jugado entre las diferentes EPSs privadas. Sin embargo, con el gobierno de Petro se está planteando la posibilidad de que la salud sea administrada por el estado. Esto resulta una oportunidad, ya que conociendo los comentarios que tiene la gente respecto al tercer objetivo se pueden identificar falencias y oportunidades de mejora. El objetivo 4 trata la educación de calidad. En Colombia el acceso a la educación en ciertas zonas del país es complejo, y en aquellas zonas donde puede llegar, no se dicta con la mejor calidad posible. El abordar este objetivo en el país puede traer un gran impacto, pues si una mayor población puede acceder a una educación de calidad, tendrán mejores oportunidades y la calidad de vida mejoraría. El objetivo 5 es la igualdad de género. En Colombia es un tema delicado que ha ocasionado múltiples marchas en inconformidades dentro de las ciudades. Tendría un gran impacto abordar este objetivo, pues de esta manera se reduciría la amplia brecha de género que existe actualmente, y que genera de forma indirecta una discriminación pronunciada a la mujer.
-Enfoque Analítico	Con el fin de alcanzar los objetivos propuestos, se concretó el siguiente enfoque analítico: Como lo que se busca es que, a partir de un conjunto de comentarios no organizados con elementos en común (y con una temática acorde con uno de los 3 objetivos previamente mencionados), se puedan generar subgrupos tratando de categorizar cada comentario en uno de los 3 ODS, es necesario aplicar técnicas de aprendizaje automático orientadas a la clasificación. La clasificación permitirá entonces que, a partir de un análisis y una tokenización del texto presente en cada mensaje, se puedan agrupar comentarios similares y asignarles un ODS específico. Los algoritmos que se utilizarán serán: K-Nearest Neighbors (KNN), TF-IDF con Random Forest, y un árbol de decisión.
-Organización y rol dentro de ella que se beneficia con la oportunidad definida	La organización es el Fondo de Población de las Naciones Unidas y el rol que se beneficia es el de beneficiario, esta denominación acuña, en el contexto de los objetivos de desarrollo sostenible escogidos a personas vulnerables y desfavorecidas en la dimensión de salud, educación e igualdad de género que han sido integradas a un programa de la organización.
-Contacto con experto externo al proyecto	Correo: [g.quintana1@uniandes.edu.co](mailto:g.quintana1@uniandes.edu.co)
-Canal: Zoom.
-Fecha de reunión: Aún sin definir.
-
-Entendimiento y preparación de los datos
-Entendimiento
+# Entendimiento y preparación de los datos
+## Entendimiento
 En la distribución de los datos se identificó que los datos contenían caracteres especiales y algunos que carecían de sentido a causa de la codificación en la que se dejaron, además de tener datos numéricos. Se tenían 3000 datos, 1000 por cada Objetivo de desarrollo sostenible (3,4,5), sin filas duplicadas ni valores nulos. 
 Dada esta distribución identificamos que, para entrenar modelos de clasificación, se debía realizar una preparación de los textos para que puedan ser entendidos por los algoritmos de clasificación.
-Preparación
+
+## Preparación
 Para un adecuado procesamiento de cada uno de los textos se vio necesario hacer una limpieza de los datos, la cual consistió en poner todos los textos en minúscula y quitar caracteres especiales. Para este proceso se optó por la librería UnicodeData.
 Posteriormente se usó la librería spacy para procesar y operar los textos, inicialmente se pretendía usar nltk, pero debido a que está librería no tiene soporte para lenguaje español, fue descartado su uso. Con spacy se creó un objeto Doc que permite operar los textos y con este se eliminaron signos de puntuación y "stop words", por último, se realizó la correspondiente lematización de cada palabra para dejarla en su forma base y facilitar el trabajo a los algoritmos de clasificación.
 Así se creó una nueva columna en el dataframe llamada "words" la cual contiene una lista de las palabras del texto completamente procesadas.
 Para finalizar se realizó la correspondiente normalización de las palabras para que estas sean entendidas por los algoritmos de clasificación, para esto se usó un vectorizados TF-IDF para tener en cuenta la relación de las palabras con el resto del texto, esto es bastante útil ya que nos da una idea aproximada de la relevancia de la palabra con respecto a las demás presentes en el texto.
 
-Modelado y evaluación
+# Modelado y evaluación
 En este apartado se presenta información pertinente con respecto a los algoritmos de clasificación nombrados en el enfoque analítico. 
 Árbol de decisión (Hecho por Jesús Davila)
 Un árbol de decisión es un modelo de machine learning que se utiliza para tomar decisiones basadas en condiciones o reglas. Puede ser representado visualmente como un árbol donde cada nodo representa una condición o atributo, cada rama representa el resultado de la condición, y cada hoja representa la decisión final o la clase a la que pertenece un dato.
@@ -1265,27 +1031,3 @@ Este resulta de combinar TF-IDF con Random Forest. Por un lado, TF-IDF es una t�
 El workflow sigue como se narra a continación. Primero, se usa TF-IDF para representar cada entrada de texto como un vector de características, donde cada palabra tiene un peso TF-IDF. Cada entrada de texto se convierte en un vector numérico que puede ser utilizado como entrada para algoritmos de aprendizaje automático. Segundo, una vez obetenida la representación TF-IDF de los documentos, se usa Random Forest como modelo de clasificación. Cada árbol en el bosque se entrena con estos vectores TF-IDF. Finalmente, se obtienen las predicciones y se ha clasificado las entradas de texto.
 Output de los modelos
 Es imperante aclarar que el resultado para todos estos modelos es un pipeline con una clasificación asignada a los textos de prueba suministrados por la organización. Sobre este pipeline se calculan las métricas de calidad, las cuales nos inclinaron a escoger el modelo de TF-IDF con Random Forest. Esta discusión se puede leer en el siguiente apartado del presente documento.
-
-Resultados	
-En general, los 3 modelos fueron eficientes y adecuados en la resolución del problema. A continuación, siguiendo el orden respectivo del apartado anterior, se presentan los resultados de cada uno de ellos:
-
-Árbol de decisión
-
-•	Teniendo en cuenta las matrices de confusión anteriores, se puede afirmar que es un buen modelo, pues más del 89% de los mensajes fueron categorizados correctamente en cada caso.
-
-K-Nearest Neighbors
-
-•	Teniendo en cuenta las matrices de confusión anteriores, se puede afirmar que es un buen modelo, pues más del 93% de los mensajes fueron categorizados correctamente en cada caso. Además, como se observará a continuación, el modelo tiene una muy buena precisión (del 94%). En términos de recall y f1-score, se tienen métricas favorables, pues no hay un overfitting, y la diferencia entre las métricas obtenidas en los datos de prueba y las obtenidas en los datos de entrenamiento no es muy considerable.
-
-
-TF-IDF con Random Forest 
-
-•	Teniendo en cuenta las matrices de confusión anteriores, se puede afirmar que aparentemente es un excelente modelo, pues el 100% de los mensajes fueron categorizados correctamente en cada caso. Además, como se observará a continuación, el modelo tiene una muy buena precisión (del 100%). En términos de recall y f1-score, se tienen métricas favorables, pues no hay un overfitting, y la diferencia entre las métricas obtenidas en los datos de prueba y las obtenidas en los datos de entrenamiento es nula.
-
-Mapa de actores
-
-Trabajo en equipo
-	Líder de proyecto: Santiago Bastos.
-	Líder de negocio: Santiago Bastos.
-	Líder de datos: Jesús Davila.
-	Líder de analítica: David Valderrama.
