@@ -1031,3 +1031,35 @@ Este resulta de combinar TF-IDF con Random Forest. Por un lado, TF-IDF es una t�
 El workflow sigue como se narra a continación. Primero, se usa TF-IDF para representar cada entrada de texto como un vector de características, donde cada palabra tiene un peso TF-IDF. Cada entrada de texto se convierte en un vector numérico que puede ser utilizado como entrada para algoritmos de aprendizaje automático. Segundo, una vez obetenida la representación TF-IDF de los documentos, se usa Random Forest como modelo de clasificación. Cada árbol en el bosque se entrena con estos vectores TF-IDF. Finalmente, se obtienen las predicciones y se ha clasificado las entradas de texto.
 Output de los modelos
 Es imperante aclarar que el resultado para todos estos modelos es un pipeline con una clasificación asignada a los textos de prueba suministrados por la organización. Sobre este pipeline se calculan las métricas de calidad, las cuales nos inclinaron a escoger el modelo de TF-IDF con Random Forest. Esta discusión se puede leer en el siguiente apartado del presente documento.
+
+# Resultados
+
+En general, los 3 modelos fueron eficientes y adecuados en la resolución del problema. A continuación, siguiendo el orden respectivo del apartado anterior, se presentan los resultados de cada uno de ellos:
+
+## árbol de decisión
+![image](https://github.com/L1nkM3tal555/Proyecto1_Inteligencia_de_Negocios/assets/88841538/e7a4a16f-d051-4a4c-8dc8-ee131a89c022)
+![image](https://github.com/L1nkM3tal555/Proyecto1_Inteligencia_de_Negocios/assets/88841538/52e40fe5-ad53-4948-9226-0d09486deb98)
+
+- Teniendo en cuenta las matrices de confusión anteriores, se puede afirmar que es un buen modelo, pues más del 89% de los mensajes fueron categorizados correctamente en cada caso.
+
+
+## K-Nearest Neighbors
+![image](https://github.com/L1nkM3tal555/Proyecto1_Inteligencia_de_Negocios/assets/88841538/f65df014-2397-46d1-97aa-91ed8363d941)
+![image](https://github.com/L1nkM3tal555/Proyecto1_Inteligencia_de_Negocios/assets/88841538/79f07331-0755-406a-9437-85c7f53b2fd2)
+
+- Teniendo en cuenta las matrices de confusión anteriores, se puede afirmar que es un buen modelo, pues más del 93% de los mensajes fueron categorizados correctamente en cada caso. Además, como se observará a continuación, el modelo tiene una muy buena precisión (del 94%). En términos de recall y f1-score, se tienen métricas favorables, pues no hay un overfitting, y la diferencia entre las métricas obtenidas en los datos de prueba y las obtenidas en los datos de entrenamiento no es muy considerable.
+
+![image](https://github.com/L1nkM3tal555/Proyecto1_Inteligencia_de_Negocios/assets/88841538/433cb1b4-eaeb-4f65-b55d-e944c9c00576)
+
+
+## TF-IDF con Random Forest
+
+![image](https://github.com/L1nkM3tal555/Proyecto1_Inteligencia_de_Negocios/assets/88841538/88d93419-5213-4412-b314-41c06425a52b)
+
+![image](https://github.com/L1nkM3tal555/Proyecto1_Inteligencia_de_Negocios/assets/88841538/f1e55372-becb-47fe-aa7c-a0b870c94098)
+
+•	Teniendo en cuenta las matrices de confusión anteriores, se puede afirmar que aparentemente es un excelente modelo, pues el 100% de los mensajes fueron categorizados correctamente en cada caso. Además, como se observará a continuación, el modelo tiene una muy buena precisión (del 100%). En términos de recall y f1-score, se tienen métricas favorables, pues no hay un overfitting, y la diferencia entre las métricas obtenidas en los datos de prueba y las obtenidas en los datos de entrenamiento es nula.
+
+![image](https://github.com/L1nkM3tal555/Proyecto1_Inteligencia_de_Negocios/assets/88841538/58c29954-b595-4d15-ad3a-3d0311fcd098)
+
+
